@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="calci.css" />
+</head>
+
+<body>
+  <form class="Calculator">
+    <div class="form-group">
+      <input type="text">
+    </div>
+    <div class="form-group">
+      <button type="button" class="btn" onclick="addvalue('%')">%</button>
+      <button type="button" class="btn" onclick="clearAll()" >C</button>
+      <button type="button" class="btn" onclick="delone()">DEL</button>
+      <button type="button" class="btn" onclick="addvalue('/')">/</button>
+    </div>
+    <div class="form-group">
+      <button type="button" class="btn" onclick="addvalue('1')">1</button>
+      <button type="button" class="btn" onclick="addvalue('2')">2</button>
+      <button type="button" class="btn" onclick="addvalue('3')">3</button>
+      <button type="button" class="btn" onclick="addvalue('+')">+</button>
+    </div>
+    <div class="form-group">
+      <button type="button" class="btn" onclick="addvalue('4')">4</button>
+      <button type="button" class="btn" onclick="addvalue('5')">5</button>
+      <button type="button" class="btn" onclick="addvalue('6')">6</button>
+      <button type="button" class="btn" onclick="addvalue('-')">-</button>
+    </div>
+    <div class="form-group">
+      <button type="button" class="btn" onclick="addvalue('7')">7</button>
+      <button type="button" class="btn" onclick="addvalue('8')">8</button>
+      <button type="button" class="btn" onclick="addvalue('9')">9</button>
+      <button type="button" class="btn" onclick="addvalue('*')">X</button>
+    </div>
+    <div class="form-group">
+      <button type="button" class="btn" onclick="addvalue('00')">00</button>
+      <button type="button" class="btn" onclick="addvalue('0')">0</button>
+      <button type="button" class="btn" onclick="addvalue('.')">.</button>
+      <button type="button" class="equalto" onclick="ans()">=</button>
+    </div>
+  </form>
+
+  <script src="calci.js"></script>
+</body>
+
+</html>
